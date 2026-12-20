@@ -1,0 +1,13 @@
+contourpy==1.4.0
+joblib==1.6.0
+matplotlib==3.11.2
+mne==1.13.2
+numpy==2.5.5
+onnx==1.24.0
+onnxruntime==1.32.0
+onnxscript==0.7.2
+pooch==1.9.0
+pytest==9.2.0
+scikit-learn==1.10.0
+scipy==1.18.1
+torch==2.16.0
