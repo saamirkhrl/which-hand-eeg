@@ -1,0 +1,31 @@
+{
+ "final": true,
+ "note": "measured from ElevenLabs alignment of voice.wav (take 2), shifted by voice_offset 0.5 s",
+ "voice_offset": 0.5,
+ "anchors": {
+  "l1": 0.667,
+  "was": 3.841,
+  "l2": 7.585,
+  "people21": 10.597,
+  "l3": 11.411,
+  "pct766": 13.12,
+  "classic": 15.684,
+  "l4": 19.99,
+  "pct798": 22.073,
+  "checked": 24.312,
+  "forehead": 27.079,
+  "eyes": 28.259,
+  "l5": 29.114,
+  "glanced": 32.288,
+  "chunk": 34.16,
+  "l6": 36.317,
+  "pct766b": 40.021,
+  "l7": 41.825,
+  "mu": 45.759,
+  "l8": 47.672,
+  "medical": 50.887,
+  "vo_end": 53.084,
+  "try": 52.026
+ },
+ "duration": 55.484
+}

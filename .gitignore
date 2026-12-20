@@ -6,3 +6,16 @@ __pycache__/
 debug_out/
 results/sweep/*.pt
 results/parts/
+
+# video build junk
+video/node_modules/
+video/frames/
+video/render/
+video/stills/
+video/audio/raw/
+video/audio/takes/
+video/audio/*.raw.*
+video/**/*.png.tmp
+video/audio/take1/
+video/audio/*.wav
+video/out/silent.mp4

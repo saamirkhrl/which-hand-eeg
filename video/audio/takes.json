@@ -1,0 +1,24 @@
+[
+ {
+  "time": "2026-12-20T17:06:54",
+  "chars": 969,
+  "model": "eleven_v4",
+  "voice_id": "RODGBHgXNtBPogXIm3dH",
+  "voice_settings": {
+   "stability": 0.4,
+   "similarity": 0.7
+  },
+  "out": "voice"
+ },
+ {
+  "time": "2026-12-20T17:07:19",
+  "chars": 962,
+  "model": "eleven_v4",
+  "voice_id": "RODGBHgXNtBPogXIm3dH",
+  "voice_settings": {
+   "stability": 0.4,
+   "similarity": 0.7
+  },
+  "out": "voice"
+ }
+]

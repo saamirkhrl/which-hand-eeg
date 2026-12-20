@@ -1,0 +1,797 @@
+[
+ {
+  "word": "This",
+  "start": 0.167,
+  "end": 0.33
+ },
+ {
+  "word": "is",
+  "start": 0.411,
+  "end": 0.655
+ },
+ {
+  "word": "three",
+  "start": 0.737,
+  "end": 0.899
+ },
+ {
+  "word": "seconds",
+  "start": 1.062,
+  "end": 1.469
+ },
+ {
+  "word": "of",
+  "start": 1.551,
+  "end": 1.713
+ },
+ {
+  "word": "real",
+  "start": 1.795,
+  "end": 2.039
+ },
+ {
+  "word": "brain",
+  "start": 2.202,
+  "end": 2.364
+ },
+ {
+  "word": "signal.",
+  "start": 2.446,
+  "end": 3.097
+ },
+ {
+  "word": "Was",
+  "start": 3.341,
+  "end": 3.504
+ },
+ {
+  "word": "this",
+  "start": 3.585,
+  "end": 3.667
+ },
+ {
+  "word": "person",
+  "start": 3.748,
+  "end": 3.992
+ },
+ {
+  "word": "imagining",
+  "start": 4.074,
+  "end": 4.562
+ },
+ {
+  "word": "their",
+  "start": 4.684,
+  "end": 4.806
+ },
+ {
+  "word": "left",
+  "start": 4.928,
+  "end": 5.05
+ },
+ {
+  "word": "fist,",
+  "start": 5.132,
+  "end": 5.702
+ },
+ {
+  "word": "or",
+  "start": 5.783,
+  "end": 5.864
+ },
+ {
+  "word": "their",
+  "start": 5.946,
+  "end": 6.027
+ },
+ {
+  "word": "right?",
+  "start": 6.109,
+  "end": 6.923
+ },
+ {
+  "word": "I",
+  "start": 7.085,
+  "end": 7.139
+ },
+ {
+  "word": "built",
+  "start": 7.194,
+  "end": 7.248
+ },
+ {
+  "word": "a",
+  "start": 7.411,
+  "end": 7.52
+ },
+ {
+  "word": "tiny",
+  "start": 7.628,
+  "end": 7.736
+ },
+ {
+  "word": "neural",
+  "start": 7.818,
+  "end": 8.062
+ },
+ {
+  "word": "network",
+  "start": 8.143,
+  "end": 8.469
+ },
+ {
+  "word": "to",
+  "start": 8.55,
+  "end": 8.632
+ },
+ {
+  "word": "guess,",
+  "start": 8.835,
+  "end": 9.079
+ },
+ {
+  "word": "and",
+  "start": 9.12,
+  "end": 9.364
+ },
+ {
+  "word": "tested",
+  "start": 9.527,
+  "end": 9.69
+ },
+ {
+  "word": "it",
+  "start": 9.771,
+  "end": 9.853
+ },
+ {
+  "word": "on",
+  "start": 9.934,
+  "end": 10.016
+ },
+ {
+  "word": "twenty-one",
+  "start": 10.097,
+  "end": 10.504
+ },
+ {
+  "word": "people",
+  "start": 10.585,
+  "end": 10.829
+ },
+ {
+  "word": "it",
+  "start": 10.911,
+  "end": 11.074
+ },
+ {
+  "word": "never",
+  "start": 11.155,
+  "end": 11.399
+ },
+ {
+  "word": "saw.",
+  "start": 11.481,
+  "end": 12.172
+ },
+ {
+  "word": "It",
+  "start": 12.213,
+  "end": 12.295
+ },
+ {
+  "word": "got",
+  "start": 12.417,
+  "end": 12.539
+ },
+ {
+  "word": "seventy-six",
+  "start": 12.62,
+  "end": 13.19
+ },
+ {
+  "word": "point",
+  "start": 13.271,
+  "end": 13.515
+ },
+ {
+  "word": "six",
+  "start": 13.597,
+  "end": 13.76
+ },
+ {
+  "word": "percent",
+  "start": 13.841,
+  "end": 14.167
+ },
+ {
+  "word": "right.",
+  "start": 14.492,
+  "end": 14.858
+ },
+ {
+  "word": "The",
+  "start": 14.899,
+  "end": 14.981
+ },
+ {
+  "word": "classic",
+  "start": 15.184,
+  "end": 15.387
+ },
+ {
+  "word": "method",
+  "start": 15.55,
+  "end": 15.713
+ },
+ {
+  "word": "gets",
+  "start": 15.794,
+  "end": 15.876
+ },
+ {
+  "word": "fifty-five,",
+  "start": 15.957,
+  "end": 16.812
+ },
+ {
+  "word": "and",
+  "start": 16.853,
+  "end": 17.097
+ },
+ {
+  "word": "guessing",
+  "start": 17.219,
+  "end": 17.504
+ },
+ {
+  "word": "gets",
+  "start": 17.585,
+  "end": 17.667
+ },
+ {
+  "word": "about",
+  "start": 17.748,
+  "end": 17.992
+ },
+ {
+  "word": "fifty.",
+  "start": 18.073,
+  "end": 18.847
+ },
+ {
+  "word": "But",
+  "start": 19.49,
+  "end": 19.539
+ },
+ {
+  "word": "my",
+  "start": 19.661,
+  "end": 19.783
+ },
+ {
+  "word": "first",
+  "start": 19.905,
+  "end": 20.027
+ },
+ {
+  "word": "version",
+  "start": 20.108,
+  "end": 20.434
+ },
+ {
+  "word": "scored",
+  "start": 20.515,
+  "end": 20.841
+ },
+ {
+  "word": "higher,",
+  "start": 21.004,
+  "end": 21.492
+ },
+ {
+  "word": "seventy-nine",
+  "start": 21.573,
+  "end": 22.062
+ },
+ {
+  "word": "point",
+  "start": 22.225,
+  "end": 22.469
+ },
+ {
+  "word": "eight.",
+  "start": 22.55,
+  "end": 23.364
+ },
+ {
+  "word": "Then",
+  "start": 23.445,
+  "end": 23.527
+ },
+ {
+  "word": "I",
+  "start": 23.608,
+  "end": 23.69
+ },
+ {
+  "word": "checked",
+  "start": 23.812,
+  "end": 23.934
+ },
+ {
+  "word": "which",
+  "start": 24.015,
+  "end": 24.178
+ },
+ {
+  "word": "electrodes",
+  "start": 24.341,
+  "end": 24.748
+ },
+ {
+  "word": "it",
+  "start": 24.788,
+  "end": 24.829
+ },
+ {
+  "word": "used",
+  "start": 24.911,
+  "end": 25.155
+ },
+ {
+  "word": "most.",
+  "start": 25.318,
+  "end": 25.887
+ },
+ {
+  "word": "They",
+  "start": 25.969,
+  "end": 26.009
+ },
+ {
+  "word": "were",
+  "start": 26.05,
+  "end": 26.131
+ },
+ {
+  "word": "on",
+  "start": 26.172,
+  "end": 26.213
+ },
+ {
+  "word": "the",
+  "start": 26.294,
+  "end": 26.457
+ },
+ {
+  "word": "forehead,",
+  "start": 26.579,
+  "end": 27.027
+ },
+ {
+  "word": "right",
+  "start": 27.108,
+  "end": 27.271
+ },
+ {
+  "word": "next",
+  "start": 27.352,
+  "end": 27.515
+ },
+ {
+  "word": "to",
+  "start": 27.556,
+  "end": 27.597
+ },
+ {
+  "word": "the",
+  "start": 27.637,
+  "end": 27.678
+ },
+ {
+  "word": "eyes.",
+  "start": 27.759,
+  "end": 28.573
+ },
+ {
+  "word": "The",
+  "start": 28.614,
+  "end": 28.655
+ },
+ {
+  "word": "target",
+  "start": 28.736,
+  "end": 29.062
+ },
+ {
+  "word": "was",
+  "start": 29.143,
+  "end": 29.224
+ },
+ {
+  "word": "on",
+  "start": 29.306,
+  "end": 29.469
+ },
+ {
+  "word": "one",
+  "start": 29.55,
+  "end": 29.631
+ },
+ {
+  "word": "side",
+  "start": 29.713,
+  "end": 29.876
+ },
+ {
+  "word": "of",
+  "start": 29.916,
+  "end": 29.957
+ },
+ {
+  "word": "the",
+  "start": 29.998,
+  "end": 30.038
+ },
+ {
+  "word": "screen,",
+  "start": 30.12,
+  "end": 30.608
+ },
+ {
+  "word": "so",
+  "start": 30.771,
+  "end": 30.934
+ },
+ {
+  "word": "people",
+  "start": 31.096,
+  "end": 31.259
+ },
+ {
+  "word": "probably",
+  "start": 31.503,
+  "end": 31.748
+ },
+ {
+  "word": "glanced",
+  "start": 31.788,
+  "end": 32.073
+ },
+ {
+  "word": "at",
+  "start": 32.155,
+  "end": 32.236
+ },
+ {
+  "word": "it,",
+  "start": 32.317,
+  "end": 32.562
+ },
+ {
+  "word": "and",
+  "start": 32.684,
+  "end": 32.806
+ },
+ {
+  "word": "I",
+  "start": 32.887,
+  "end": 32.969
+ },
+ {
+  "word": "think",
+  "start": 33.05,
+  "end": 33.131
+ },
+ {
+  "word": "a",
+  "start": 33.213,
+  "end": 33.294
+ },
+ {
+  "word": "good",
+  "start": 33.376,
+  "end": 33.538
+ },
+ {
+  "word": "chunk",
+  "start": 33.66,
+  "end": 33.782
+ },
+ {
+  "word": "of",
+  "start": 33.823,
+  "end": 33.864
+ },
+ {
+  "word": "that",
+  "start": 33.945,
+  "end": 34.027
+ },
+ {
+  "word": "score",
+  "start": 34.189,
+  "end": 34.352
+ },
+ {
+  "word": "was",
+  "start": 34.474,
+  "end": 34.596
+ },
+ {
+  "word": "eye",
+  "start": 34.678,
+  "end": 34.759
+ },
+ {
+  "word": "movement.",
+  "start": 34.841,
+  "end": 35.736
+ },
+ {
+  "word": "So",
+  "start": 35.817,
+  "end": 35.899
+ },
+ {
+  "word": "I",
+  "start": 36.062,
+  "end": 36.143
+ },
+ {
+  "word": "retrained",
+  "start": 36.224,
+  "end": 36.631
+ },
+ {
+  "word": "it",
+  "start": 36.713,
+  "end": 36.794
+ },
+ {
+  "word": "on",
+  "start": 36.916,
+  "end": 37.038
+ },
+ {
+  "word": "only",
+  "start": 37.12,
+  "end": 37.364
+ },
+ {
+  "word": "the",
+  "start": 37.405,
+  "end": 37.445
+ },
+ {
+  "word": "motor",
+  "start": 37.527,
+  "end": 37.771
+ },
+ {
+  "word": "cortex",
+  "start": 37.852,
+  "end": 38.259
+ },
+ {
+  "word": "channels.",
+  "start": 38.463,
+  "end": 39.073
+ },
+ {
+  "word": "That's",
+  "start": 39.154,
+  "end": 39.317
+ },
+ {
+  "word": "the",
+  "start": 39.399,
+  "end": 39.48
+ },
+ {
+  "word": "seventy-six",
+  "start": 39.521,
+  "end": 39.887
+ },
+ {
+  "word": "point",
+  "start": 40.05,
+  "end": 40.131
+ },
+ {
+  "word": "six.",
+  "start": 40.294,
+  "end": 41.189
+ },
+ {
+  "word": "And",
+  "start": 41.325,
+  "end": 41.352
+ },
+ {
+  "word": "the",
+  "start": 41.393,
+  "end": 41.433
+ },
+ {
+  "word": "raw",
+  "start": 41.515,
+  "end": 41.678
+ },
+ {
+  "word": "data",
+  "start": 41.759,
+  "end": 42.085
+ },
+ {
+  "word": "matches",
+  "start": 42.166,
+  "end": 42.492
+ },
+ {
+  "word": "the",
+  "start": 42.532,
+  "end": 42.573
+ },
+ {
+  "word": "textbook:",
+  "start": 42.654,
+  "end": 43.468
+ },
+ {
+  "word": "imagining",
+  "start": 43.631,
+  "end": 44.038
+ },
+ {
+  "word": "one",
+  "start": 44.119,
+  "end": 44.282
+ },
+ {
+  "word": "hand",
+  "start": 44.364,
+  "end": 44.608
+ },
+ {
+  "word": "lowers",
+  "start": 44.771,
+  "end": 45.015
+ },
+ {
+  "word": "the",
+  "start": 45.096,
+  "end": 45.178
+ },
+ {
+  "word": "mu",
+  "start": 45.259,
+  "end": 45.422
+ },
+ {
+  "word": "rhythm",
+  "start": 45.462,
+  "end": 45.747
+ },
+ {
+  "word": "on",
+  "start": 45.788,
+  "end": 45.829
+ },
+ {
+  "word": "the",
+  "start": 45.91,
+  "end": 45.992
+ },
+ {
+  "word": "other",
+  "start": 46.073,
+  "end": 46.236
+ },
+ {
+  "word": "side.",
+  "start": 46.317,
+  "end": 47.131
+ },
+ {
+  "word": "It's",
+  "start": 47.172,
+  "end": 47.294
+ },
+ {
+  "word": "a",
+  "start": 47.335,
+  "end": 47.375
+ },
+ {
+  "word": "replay",
+  "start": 47.457,
+  "end": 47.701
+ },
+ {
+  "word": "of",
+  "start": 47.782,
+  "end": 47.864
+ },
+ {
+  "word": "lab",
+  "start": 47.986,
+  "end": 48.108
+ },
+ {
+  "word": "data,",
+  "start": 48.189,
+  "end": 48.678
+ },
+ {
+  "word": "not",
+  "start": 48.759,
+  "end": 48.84
+ },
+ {
+  "word": "a",
+  "start": 48.881,
+  "end": 48.922
+ },
+ {
+  "word": "live",
+  "start": 49.044,
+  "end": 49.166
+ },
+ {
+  "word": "headset,",
+  "start": 49.288,
+  "end": 49.736
+ },
+ {
+  "word": "and",
+  "start": 49.858,
+  "end": 49.98
+ },
+ {
+  "word": "not",
+  "start": 50.061,
+  "end": 50.224
+ },
+ {
+  "word": "a",
+  "start": 50.305,
+  "end": 50.346
+ },
+ {
+  "word": "medical",
+  "start": 50.387,
+  "end": 50.712
+ },
+ {
+  "word": "device.",
+  "start": 50.916,
+  "end": 51.445
+ },
+ {
+  "word": "Try",
+  "start": 51.526,
+  "end": 51.608
+ },
+ {
+  "word": "it",
+  "start": 51.648,
+  "end": 51.689
+ },
+ {
+  "word": "in",
+  "start": 51.73,
+  "end": 51.771
+ },
+ {
+  "word": "your",
+  "start": 51.852,
+  "end": 51.933
+ },
+ {
+  "word": "browser.",
+  "start": 52.137,
+  "end": 52.584
+ }
+]

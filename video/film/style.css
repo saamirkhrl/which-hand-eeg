@@ -1,0 +1,23 @@
+@font-face{font-family:Inter;font-weight:400;src:url(../assets/fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:600;src:url(../assets/fonts/inter-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:700;src:url(../assets/fonts/inter-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:800;src:url(../assets/fonts/inter-latin-800-normal.woff2) format("woff2")}
+html,body{margin:0;padding:0;background:#0A0C10;overflow:hidden}
+#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;background:#0A0C10;
+  font-family:Inter,sans-serif;color:#F2F4F7}
+.lbl{font-variant-numeric:tabular-nums}
+.shot{position:absolute;left:0;top:0;width:1920px;height:1080px}
+.abs{position:absolute}
+.cap{position:absolute;white-space:nowrap;line-height:1.12;letter-spacing:-0.01em}
+.cap .h{opacity:0}
+.cap .r{color:#FF5A4E}
+.cap .u{text-decoration:underline;text-decoration-color:#FF5A4E;text-decoration-thickness:6px;text-underline-offset:12px}
+.muted{color:#8A93A0}
+.card{position:absolute;background:#12161C;border:1px solid #222833;border-radius:28px;box-sizing:border-box}
+.chip{font-variant-numeric:normal;position:absolute;white-space:nowrap;border:1px solid #2B3340;border-radius:999px;background:#12161C;color:#C8CED6;box-sizing:border-box}
+.lbl{position:absolute;white-space:nowrap;line-height:1}
+.bar{position:absolute;height:100px;border-radius:14px}
+#vig{position:absolute;left:0;top:0;width:1920px;height:1080px;pointer-events:none;
+  background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 58%,rgba(0,0,0,0.42) 100%)}
+#fade{position:absolute;left:0;top:0;width:1920px;height:1080px;background:#000;opacity:0;pointer-events:none}
+svg{position:absolute;left:0;top:0;overflow:visible}
