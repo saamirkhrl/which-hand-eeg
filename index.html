@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which hand is this brain imagining?</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/ort.min.js"></script>
+</head>
+<body>
+<header>
+  <h1>Which hand is this brain imagining?</h1>
+  <p class="intro">The network gets 3 seconds of EEG from someone it has never seen and guesses whether they imagined squeezing their left or right fist.</p>
+  <p class="note">Not a medical device. Replay of recorded research data (PhysioNet EEGBCI).</p>
+</header>
+<main>
+  <section id="left">
+    <canvas id="eeg" width="800" height="330"></canvas>
+    <div id="track">
+      <div class="goal" id="goalL">L</div>
+      <div class="lane"><div id="ball"></div></div>
+      <div class="goal" id="goalR">R</div>
+    </div>
+    <div id="controls">
+      <button id="play">Pause</button>
+      <button id="next">Next</button>
+      <button id="speed">1x</button>
+      <span id="status">loading...</span>
+    </div>
+  </section>
+  <section id="right">
+    <div class="label">Model prediction</div>
+    <div id="bar"><div id="fillL"></div><div id="fillR"></div><div id="mid"></div>
+      <span class="end l">LEFT</span><span class="end r">RIGHT</span></div>
+    <div id="conf">-</div>
+    <div id="truth">Truth: -</div>
+    <div id="score">0 / 0 correct</div>
+    <div id="summary">-</div>
+    <div id="mapbox"><img id="trialmap" alt="" width="132" height="132"><div class="cap">Where the model looked on this trial</div></div>
+  </section>
+  <section id="bottom">
+    <figure><img id="erd" alt="" height="190"><figcaption>Brain data: mu (8-13 Hz) power, right minus left</figcaption></figure>
+    <figure><img id="mmu" alt="" height="190"><figcaption>Model: which channels matter in the mu band</figcaption></figure>
+  </section>
+</main>
+<footer><span id="meta">-</span><span id="mode" class="tag">-</span></footer>
+<script src="app.js"></script>
+</body>
+</html>
