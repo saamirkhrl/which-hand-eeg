@@ -1,6 +1,6 @@
 # Which hand is this brain imagining?
 
-A small neural network that reads 3 seconds of EEG and guesses whether someone was imagining squeezing their left or right fist. It gets 76.6% right (724 of 945 trials) on 21 people it never saw during training, with a 95% CI of 70.3-82.4% from resampling people. Chance is about 50%. The demo in `web/` replays recorded trials and runs the model in the browser.
+A small neural network that reads 3 seconds of EEG and guesses whether someone was imagining squeezing their left or right fist. It gets 76.6% right (724 of 945 trials) on 21 people it never saw during training, with a 95% CI of 70.3-82.4% from resampling people. Chance is about 50%. The demo replays recorded trials and runs the model in the browser: https://saamirkhrl.github.io/which-hand-eeg/
 
 ![results](results/figures/eye_check.png)
 
